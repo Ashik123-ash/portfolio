@@ -264,7 +264,7 @@ export default function Contact() {
                     href={profile.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="icon-btn !h-9 !w-9"
+                    className="icon-btn !h-11 !w-11"
                     aria-label="LinkedIn profile (opens in a new tab)"
                   >
                     <Linkedin className="h-3.5 w-3.5" aria-hidden="true" />
@@ -274,7 +274,7 @@ export default function Contact() {
                       href={profile.github}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="icon-btn !h-9 !w-9"
+                      className="icon-btn !h-11 !w-11"
                       aria-label="GitHub profile (opens in a new tab)"
                     >
                       <Github className="h-3.5 w-3.5" aria-hidden="true" />

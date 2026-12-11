@@ -366,8 +366,9 @@ Then check:
 ## 11. Performance & engineering notes
 
 - Local SVG artwork for every project — no external image requests or broken hotlinks.
-- Lazy-loaded project images and deferred font loading.
-- Long-cache headers for hashed assets via `vercel.json` / `netlify.toml`.
+- Self-hosted Inter and Sora variable fonts — no Google Fonts request.
+- Lazy-loaded project images and preloaded fonts.
+- Long-cache headers for hashed assets and fonts via `vercel.json` / `netlify.toml`.
 - Only lightweight runtime dependencies: React, React DOM and Lucide icons.
 - No analytics, trackers or third-party scripts.
 - Animations respect `prefers-reduced-motion`.
