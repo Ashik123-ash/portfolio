@@ -7,7 +7,6 @@ const iconMap = {
   code: Code2,
   chart: BarChart3,
   brain: BrainCircuit,
-  tools: Wrench,
 };
 
 const levelStyles = {
