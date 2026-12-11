@@ -214,7 +214,7 @@
   }
 
   .icon-btn {
-    @apply inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] text-slate-300 transition-all duration-200;
+    @apply inline-flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] text-slate-300 transition-all duration-200;
   }
   .icon-btn:hover {
     @apply border-blue-400/40 bg-blue-500/10 text-blue-200;
