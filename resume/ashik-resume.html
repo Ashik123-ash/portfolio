@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mahammad Ashik — Resume</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 0;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        background: #eef2f8;
+        color: #1e293b;
+        font-family: "Segoe UI", Calibri, Arial, sans-serif;
+        font-size: 9.4pt;
+        line-height: 1.5;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .page {
+        width: 210mm;
+        height: 296mm;
+        overflow: hidden;
+        margin: 0 auto;
+        background: #ffffff;
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* ── Header ─────────────────────────────────────────── */
+      .header {
+        background: #0a1020;
+        color: #ffffff;
+        padding: 10mm 14mm 7.5mm;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .header::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(240px 160px at 88% -10%, rgba(99, 102, 241, 0.45), transparent 70%),
+          radial-gradient(200px 140px at 12% 120%, rgba(56, 189, 248, 0.22), transparent 70%);
+        pointer-events: none;
+      }
+
+      .header-top {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 8mm;
+      }
+
+      .monogram {
+        width: 12mm;
+        height: 12mm;
+        border: 1px solid rgba(148, 163, 184, 0.35);
+        border-radius: 3mm;
+        background: linear-gradient(135deg, rgba(59, 130, 246, 0.25), rgba(139, 92, 246, 0.25));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 13pt;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        flex: 0 0 auto;
+      }
+
+      h1 {
+        font-size: 22pt;
+        line-height: 1.1;
+        letter-spacing: -0.015em;
+        font-weight: 700;
+      }
+
+      .role {
+        margin-top: 2mm;
+        font-size: 9.6pt;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #93c5fd;
+      }
+
+      .contact {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2mm 6mm;
+        margin-top: 6mm;
+        font-size: 8.8pt;
+        color: #cbd5e1;
+      }
+
+      .contact span {
+        display: inline-flex;
+        align-items: center;
+        gap: 1.6mm;
+      }
+
+      .contact .dot {
+        width: 1.6mm;
+        height: 1.6mm;
+        border-radius: 50%;
+        background: #60a5fa;
+        flex: 0 0 auto;
+      }
+
+      .contact a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      /* ── Body ───────────────────────────────────────────── */
+      .body {
+        padding: 6.5mm 14mm 8mm;
+        display: flex;
+        flex-direction: column;
+        gap: 4mm;
+        flex: 1;
+      }
+
+      section {
+        break-inside: avoid;
+      }
+
+      h2 {
+        display: flex;
+        align-items: center;
+        gap: 2.5mm;
+        font-size: 10.2pt;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #1e3a8a;
+        margin-bottom: 2.6mm;
+      }
+
+      h2::before {
+        content: "";
+        width: 1.2mm;
+        height: 4.2mm;
+        border-radius: 1mm;
+        background: linear-gradient(180deg, #2563eb, #7c3aed);
+        flex: 0 0 auto;
+      }
+
+      h2::after {
+        content: "";
+        height: 1px;
+        flex: 1;
+        background: #e2e8f0;
+      }
+
+      p {
+        color: #334155;
+      }
+
+      .objective {
+        font-size: 9.8pt;
+        line-height: 1.65;
+      }
+
+      .skills {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.6mm 6mm;
+      }
+
+      .skill-row {
+        display: flex;
+        gap: 2mm;
+        font-size: 9.2pt;
+      }
+
+      .skill-row strong {
+        color: #0f172a;
+        font-weight: 600;
+        flex: 0 0 33mm;
+      }
+
+      .skill-row span {
+        color: #475569;
+      }
+
+      .project {
+        break-inside: avoid;
+        padding: 2.2mm 0 2.5mm;
+        border-bottom: 1px solid #eef2f8;
+      }
+
+      .project:first-of-type {
+        padding-top: 0;
+      }
+
+      .project:last-of-type {
+        border-bottom: 0;
+        padding-bottom: 0;
+      }
+
+      .project-head {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 4mm;
+      }
+
+      .project h3 {
+        font-size: 10.4pt;
+        font-weight: 700;
+        color: #0f172a;
+        line-height: 1.3;
+      }
+
+      .project .kind {
+        font-size: 7.8pt;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #6d28d9;
+        flex: 0 0 auto;
+      }
+
+      .project p {
+        margin-top: 1.2mm;
+        font-size: 9.2pt;
+        line-height: 1.55;
+      }
+
+      .tags {
+        margin-top: 1.6mm;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.4mm;
+      }
+
+      .tag {
+        font-size: 7.6pt;
+        font-weight: 600;
+        color: #1e40af;
+        background: #eff6ff;
+        border: 1px solid #dbeafe;
+        border-radius: 1.4mm;
+        padding: 0.5mm 1.8mm;
+      }
+
+      .experience-head,
+      .education-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 4mm;
+      }
+
+      .experience-head h3,
+      .education-head h3 {
+        font-size: 10.4pt;
+        font-weight: 700;
+        color: #0f172a;
+      }
+
+      .experience-head .role-line,
+      .education-head .role-line {
+        margin-top: 0.6mm;
+        font-size: 9pt;
+        font-weight: 600;
+        color: #1d4ed8;
+      }
+
+      .meta {
+        text-align: right;
+        font-size: 8.4pt;
+        color: #64748b;
+        flex: 0 0 auto;
+        line-height: 1.5;
+      }
+
+      .experience ul {
+        margin-top: 1.8mm;
+        padding-left: 4mm;
+        color: #334155;
+        font-size: 9.2pt;
+      }
+
+      .experience li {
+        margin-bottom: 0.8mm;
+      }
+
+      .twocol {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 7mm;
+      }
+
+      .twocol .experience-head,
+      .twocol .education-head {
+        flex-direction: column;
+        gap: 0;
+      }
+
+      .twocol .meta {
+        text-align: left;
+        margin-top: 1mm;
+      }
+
+      .twocol h2::after {
+        display: none;
+      }
+
+      .note {
+        margin-top: 1.4mm;
+        font-size: 8.4pt;
+        color: #64748b;
+      }
+
+      .footer {
+        margin-top: auto;
+        border-top: 1px solid #e2e8f0;
+        padding-top: 2.5mm;
+        display: flex;
+        justify-content: space-between;
+        font-size: 7.8pt;
+        color: #94a3b8;
+      }
+
+      @media screen {
+        body {
+          padding: 10mm 0;
+        }
+        .page {
+          box-shadow: 0 20px 60px rgba(15, 23, 42, 0.16);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <div class="header-top">
+          <div>
+            <h1>Mahammad Ashik</h1>
+            <p class="role">AI &amp; Data Science Engineer · Aspiring Data Engineer</p>
+          </div>
+          <div class="monogram">MA</div>
+        </div>
+        <div class="contact">
+          <span><span class="dot"></span>Mangalore, Karnataka, India</span>
+          <span><span class="dot"></span><a href="tel:+919019444097">+91 9019444097</a></span>
+          <span><span class="dot"></span><a href="mailto:asshikk22111@gmail.com">asshikk22111@gmail.com</a></span>
+          <span><span class="dot"></span><a href="https://www.linkedin.com/in/mahammadashik313">linkedin.com/in/mahammadashik313</a></span>
+        </div>
+      </header>
+
+      <main class="body">
+        <section>
+          <h2>Career Objective</h2>
+          <p class="objective">
+            I am an aspiring AI and Data Science professional interested in Data Engineering, Python
+            Development, Data Analytics, Artificial Intelligence and Machine Learning. I enjoy solving
+            problems, working with data and developing practical technology solutions.
+          </p>
+        </section>
+
+        <section>
+          <h2>Technical Skills</h2>
+          <div class="skills">
+            <div class="skill-row"><strong>Programming</strong><span>Python, SQL, HTML, CSS</span></div>
+            <div class="skill-row"><strong>Data Analysis</strong><span>Pandas, NumPy, Excel, Data Cleaning</span></div>
+            <div class="skill-row"><strong>Visualisation</strong><span>Power BI, Data Visualization</span></div>
+            <div class="skill-row"><strong>AI &amp; ML</strong><span>Machine Learning, Artificial Intelligence</span></div>
+            <div class="skill-row"><strong>ML Techniques</strong><span>Linear Regression, Random Forest, CNN, NLP</span></div>
+            <div class="skill-row"><strong>Fundamentals</strong><span>Data Structures &amp; Algorithms (basic)</span></div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Projects</h2>
+
+          <article class="project">
+            <div class="project-head">
+              <h3>AI-Based Sales Prediction System</h3>
+              <span class="kind">Machine Learning</span>
+            </div>
+            <p>
+              Machine learning sales forecasting project that predicts future sales from historical sales
+              data, price, discounts and festival information, helping businesses estimate stock
+              requirements and make better decisions.
+            </p>
+            <div class="tags">
+              <span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span>
+              <span class="tag">Linear Regression</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <h3>Campus Intrusion Detection System</h3>
+              <span class="kind">AI · Security</span>
+            </div>
+            <p>
+              AI-based security monitoring project focused on identifying suspicious network activities
+              using Random Forest and CNN models.
+            </p>
+            <div class="tags">
+              <span class="tag">Python</span><span class="tag">Random Forest</span><span class="tag">CNN</span>
+              <span class="tag">Machine Learning</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <h3>Movie Review Sentiment Analysis</h3>
+              <span class="kind">NLP</span>
+            </div>
+            <p>
+              Machine learning project that classifies movie reviews as positive or negative using
+              natural language processing and text classification.
+            </p>
+            <div class="tags">
+              <span class="tag">Python</span><span class="tag">NLP</span><span class="tag">Machine Learning</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <h3>Google Assistant Project</h3>
+              <span class="kind">Python</span>
+            </div>
+            <p>A basic voice-based assistant built with Python that responds to spoken commands.</p>
+            <div class="tags">
+              <span class="tag">Python</span><span class="tag">Voice Assistant</span><span class="tag">Automation</span>
+            </div>
+          </article>
+        </section>
+
+        <div class="twocol">
+          <section class="experience">
+            <h2>Internship Experience</h2>
+            <div class="experience-head">
+              <div>
+                <h3>Inventeron Technology</h3>
+                <p class="role-line">Data Science Intern</p>
+              </div>
+              <div class="meta">Bangalore, India<br />Internship</div>
+            </div>
+            <ul>
+              <li>Worked on data science concepts and practical project development.</li>
+              <li>Gained exposure to Python, data analysis and machine learning.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>Education</h2>
+            <div class="education-head">
+              <div>
+                <h3>Bachelor of Engineering — Artificial Intelligence and Data Science</h3>
+                <p class="role-line">Bearys Institute of Technology, Mangalore, Karnataka</p>
+              </div>
+              <div class="meta">CGPA: 8.4 / 10<br />Completed</div>
+            </div>
+          </section>
+        </div>
+
+        <div class="footer">
+          <span>Mahammad Ashik — Resume</span>
+          <span>+91 9019444097 · asshikk22111@gmail.com</span>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

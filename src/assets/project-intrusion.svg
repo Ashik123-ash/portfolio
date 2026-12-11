@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">Network intrusion detection illustration</title>
+  <desc id="desc">Abstract network of nodes protected by a glowing shield.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050b1a"/>
+      <stop offset="0.6" stop-color="#081426"/>
+      <stop offset="1" stop-color="#0d0a26"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="shieldFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.08"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hex" width="56" height="96" patternUnits="userSpaceOnUse">
+      <path d="M28 0L56 16V48L28 64L0 48V16Z" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg2)"/>
+  <rect width="1200" height="720" fill="url(#hex)"/>
+  <rect width="1200" height="720" fill="url(#glow2)"/>
+
+  <!-- network nodes -->
+  <g stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.6">
+    <path d="M180 200L340 150L470 260L420 400L260 430L180 330Z"/>
+    <path d="M470 260L620 190L760 260"/>
+    <path d="M420 400L560 470L720 420"/>
+    <path d="M760 260L900 210L1020 300L980 430L840 500L720 420"/>
+    <path d="M620 190L760 260L720 420"/>
+    <path d="M340 150L470 260"/>
+    <path d="M900 210L760 260"/>
+    <path d="M980 430L840 500"/>
+    <path d="M560 470L720 420"/>
+  </g>
+  <g fill="#0b1226" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="2">
+    <circle cx="180" cy="200" r="7"/>
+    <circle cx="340" cy="150" r="7"/>
+    <circle cx="470" cy="260" r="7"/>
+    <circle cx="420" cy="400" r="7"/>
+    <circle cx="260" cy="430" r="7"/>
+    <circle cx="180" cy="330" r="7"/>
+    <circle cx="620" cy="190" r="8"/>
+    <circle cx="760" cy="260" r="7"/>
+    <circle cx="900" cy="210" r="7"/>
+    <circle cx="1020" cy="300" r="7"/>
+    <circle cx="980" cy="430" r="7"/>
+    <circle cx="840" cy="500" r="7"/>
+    <circle cx="720" cy="420" r="7"/>
+    <circle cx="560" cy="470" r="7"/>
+  </g>
+  <g fill="#22d3ee">
+    <circle cx="620" cy="190" r="3.4"/>
+    <circle cx="470" cy="260" r="3"/>
+    <circle cx="840" cy="500" r="3"/>
+  </g>
+
+  <!-- alert packets -->
+  <rect x="274" y="238" width="46" height="18" rx="9" fill="#f87171" opacity="0.16"/>
+  <circle cx="290" cy="247" r="3.5" fill="#f87171"/>
+  <text x="300" y="251" font-family="Inter, sans-serif" font-size="10" fill="#fca5a5">RISK</text>
+
+  <!-- shield glow -->
+  <ellipse cx="600" cy="380" rx="250" ry="245" fill="#3b82f6" opacity="0.12" filter="url(#soft)"/>
+  <g transform="translate(600 370)">
+    <path d="M0-170C60-130 118-116 156-108V26C156 118 82 178 0 208C-82 178-156 118-156 26V-108C-118-116-60-130 0-170Z" fill="url(#shieldFill)" stroke="url(#shield)" stroke-width="4"/>
+    <path d="M0-136C46-104 92-94 122-88V22C122 96 64 144 0 170C-64 144-122 96-122 22V-88C-92-94-46-104 0-136Z" fill="none" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="8 10"/>
+    <!-- lock -->
+    <rect x="-44" y="-14" width="88" height="76" rx="16" fill="#0b1226" stroke="#60a5fa" stroke-opacity="0.8" stroke-width="3"/>
+    <path d="M-26-14V-38C-26-63-9-76 0-76C9-76 26-63 26-38V-14" fill="none" stroke="#93c5fd" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="0" cy="20" r="9" fill="#22d3ee"/>
+    <rect x="-3.5" y="24" width="7" height="18" rx="3.5" fill="#22d3ee"/>
+    <!-- scan line -->
+    <path d="M-116 140H116" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="4 8"/>
+  </g>
+
+  <!-- floating labels -->
+  <g transform="translate(128 544)">
+    <rect width="196" height="52" rx="14" fill="#0b1226" fill-opacity="0.9" stroke="#94a3b8" stroke-opacity="0.18"/>
+    <circle cx="28" cy="26" r="9" fill="#34d399" opacity="0.16"/>
+    <circle cx="28" cy="26" r="3.5" fill="#34d399"/>
+    <text x="46" y="25" font-family="Inter, sans-serif" font-size="12" fill="#94a3b8">Traffic analysis</text>
+    <rect x="46" y="32" width="70" height="5" rx="2.5" fill="#334155"/>
+  </g>
+  <g transform="translate(878 552)">
+    <rect width="192" height="52" rx="14" fill="#0b1226" fill-opacity="0.9" stroke="#94a3b8" stroke-opacity="0.18"/>
+    <circle cx="28" cy="26" r="9" fill="#f87171" opacity="0.16"/>
+    <circle cx="28" cy="26" r="3.5" fill="#f87171"/>
+    <text x="46" y="25" font-family="Inter, sans-serif" font-size="12" fill="#94a3b8">Threat detection</text>
+    <rect x="46" y="32" width="82" height="5" rx="2.5" fill="#334155"/>
+  </g>
+</svg>

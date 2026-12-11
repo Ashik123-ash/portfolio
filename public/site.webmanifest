@@ -1,0 +1,17 @@
+{
+  "name": "Mahammad Ashik — Portfolio",
+  "short_name": "Ashik Portfolio",
+  "description": "Portfolio of Mahammad Ashik — AI & Data Science Engineer and aspiring Data Engineer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#04060e",
+  "theme_color": "#04060e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
